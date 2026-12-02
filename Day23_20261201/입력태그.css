@@ -1,0 +1,68 @@
+/* 기본 웹 페이지 스타일 초기화 및 배경 설정 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 메인 제목 스타일 */
+h1 {
+    color: #2c3e50;
+    border-bottom: 3px solid #34495e;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* 서브 섹션 제목 스타일 (ul 태그, ol 태그 설명 부분) */
+h2 {
+    color: #16a085;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* 부연 설명 글꼴 스타일 */
+p {
+    color: #666666;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    background-color: #f0f3f4;
+    padding: 8px 12px;
+    border-left: 4px solid #bdc3c7;
+    border-radius: 0 4px 4px 0;
+}
+
+/* 소제목 스타일 (장보기 목록, 라면 레시피) */
+h3 {
+    color: #2980b9;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* 공통 목록 카드 스타일 */
+ul, ol {
+    background-color: #ffffff;
+    padding: 20px 20px 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+/* 목록 내부 아이템 스타일 */
+li {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* 장보기 목록 (ul) 아이템에 개별 스타일 강조 */
+ul li {
+    color: #e67e22; /* 오렌지 포인트 컬러 */
+}
+
+/* 라면 레시피 (ol) 아이템에 개별 스타일 강조 */
+ol li {
+    color: #c0392b; /* 레드 포인트 컬러 */
+}
